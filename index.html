@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>It's Not 2021 Anymore | The Real Story of VC-Backed Startups</title>
+    <meta name="description" content="An honest, interactive exploration of how the startup world changed from 2021 to 2025. For engineers, founders, and anyone curious about the real story.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Role Toggle -->
+    <div class="role-toggle">
+        <button class="role-btn active" data-role="engineer">Engineer</button>
+        <button class="role-btn" data-role="founder">Founder</button>
+        <button class="role-btn" data-role="advisor">Advisor</button>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-bar">
+        <div class="progress-fill"></div>
+    </div>
+
+    <!-- Floating Background Elements -->
+    <div class="floating-shapes">
+        <div class="floating-shape"></div>
+        <div class="floating-shape"></div>
+        <div class="floating-shape"></div>
+        <div class="floating-shape"></div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="story">
+        
+        <!-- Section 1: Welcome to 2025 -->
+        <section class="section hero" id="welcome">
+            <div class="container">
+                <h1 class="hero-title" data-text="It's not 2021 anymore.">It's not 2021 anymore.</h1>
+                <p class="hero-subtitle">Funding didn't disappear. The game changed. And most people didn't get the memo.</p>
+                
+                <div class="rocket-sequence">
+                    <div class="rocket-launch">
+                        <div class="rocket">🚀</div>
+                        <div class="year-label">2021</div>
+                    </div>
+                    <div class="explosion">💥</div>
+                    <div class="rocket-rebuild">
+                        <div class="ai-drone">🤖✨</div>
+                        <div class="year-label">2025</div>
+                    </div>
+                </div>
+
+                <div class="scroll-hint">
+                    <span class="role-specific engineer">Scroll to see what happened to your career prospects</span>
+                    <span class="role-specific founder">Scroll to see what happened to your fundraising dreams</span>
+                    <span class="role-specific advisor">Scroll to see what happened to the ecosystem you know</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: The Hiring Cliff -->
+        <section class="section" id="hiring-cliff">
+            <div class="container">
+                <h2 class="section-title">Startups stopped hiring.</h2>
+                <p class="section-subtitle">Because funding got tight. Then AI happened. Now your coworker is GPT-4.</p>
+                
+                <div class="hiring-chart">
+                    <div class="chart-container">
+                        <div class="chart-bar" data-year="2022" data-value="73000">
+                            <div class="bar-fill"></div>
+                            <div class="bar-label">73k</div>
+                            <div class="bar-year">2022</div>
+                        </div>
+                        <div class="chart-bar" data-year="2023" data-value="40000">
+                            <div class="bar-fill"></div>
+                            <div class="bar-label">40k</div>
+                            <div class="bar-year">2023</div>
+                        </div>
+                        <div class="chart-bar" data-year="2025" data-value="20000">
+                            <div class="bar-fill"></div>
+                            <div class="bar-label">20k</div>
+                            <div class="bar-year">2025</div>
+                        </div>
+                    </div>
+                    <div class="chart-title">Monthly Startup Hiring</div>
+                </div>
+
+                <div class="reveal-text">
+                    <p class="role-specific engineer">Your job market just got 3x smaller. Hope you're really good at what you do.</p>
+                    <p class="role-specific founder">Hiring is expensive. Revenue per employee is everything now.</p>
+                    <p class="role-specific advisor">The talent market flipped. Suddenly everyone's available.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Lean, Mean, AI Teams -->
+        <section class="section" id="ai-teams">
+            <div class="container">
+                <h2 class="section-title">Series A used to mean 22 people. Now it means 12.</h2>
+                <p class="section-subtitle">$400,000 ARR per employee is the new bar. Hope you're productive.</p>
+                
+                <div class="team-evolution">
+                    <div class="team-before">
+                        <div class="team-size">22 people</div>
+                        <div class="team-avatars">
+                            <div class="avatar-grid">
+                                👨‍💻👩‍💻👨‍🎨👩‍🎨👨‍💼👩‍💼👨‍🔬👩‍🔬👨‍💻👩‍💻👨‍🎨👩‍🎨👨‍💼👩‍💼👨‍🔬👩‍🔬👨‍💻👩‍💻👨‍🎨👩‍🎨👨‍💼👩‍💼👨‍🔬👩‍🔬
+                            </div>
+                        </div>
+                        <div class="productivity">$180k ARR/FTE</div>
+                        <div class="year-label">2022</div>
+                    </div>
+                    
+                    <div class="evolution-arrow">→</div>
+                    
+                    <div class="team-after">
+                        <div class="team-size">12 people</div>
+                        <div class="team-avatars">
+                            <div class="avatar-grid">
+                                👨‍💻🤖👩‍💻🤖👨‍🎨🤖👩‍🎨🤖👨‍💼🤖👩‍💼🤖
+                            </div>
+                        </div>
+                        <div class="productivity highlight">$400k ARR/FTE</div>
+                        <div class="year-label">2025</div>
+                    </div>
+                </div>
+
+                <div class="ai-copilot-note">
+                    <p>Each human now has an AI copilot. Code faster, design smarter, sell better.</p>
+                    <p class="role-specific engineer">If you're not 2x more productive than 2022, you're falling behind.</p>
+                    <p class="role-specific founder">Smaller teams, bigger outcomes. The math finally works.</p>
+                    <p class="role-specific advisor">Portfolio companies need half the people to hit the same milestones.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: VC is a Growth Drug -->
+        <section class="section" id="vc-drug">
+            <div class="container">
+                <h2 class="section-title">VC is a Growth Drug. Not a Vitamin.</h2>
+                <p class="section-subtitle">You need 300% growth. You need a GPT wrapper. You need to be Cursor.</p>
+                
+                <div class="vc-funnel">
+                    <div class="funnel-stage" data-stage="applications">
+                        <div class="stage-count">10,000</div>
+                        <div class="stage-label">Startup Applications</div>
+                    </div>
+                    <div class="funnel-stage" data-stage="meetings">
+                        <div class="stage-count">500</div>
+                        <div class="stage-label">Get a Meeting</div>
+                    </div>
+                    <div class="funnel-stage" data-stage="termsheets">
+                        <div class="stage-count">50</div>
+                        <div class="stage-label">Get a Term Sheet</div>
+                    </div>
+                    <div class="funnel-stage" data-stage="funded">
+                        <div class="stage-count">25</div>
+                        <div class="stage-label">Actually Get Funded</div>
+                        <div class="stage-note">✨ Has "AI" in pitch deck</div>
+                    </div>
+                </div>
+
+                <div class="reality-check">
+                    <p class="callout">Venture was never for everyone. Now it's barely for anyone.</p>
+                    <div class="vc-requirements">
+                        <div class="requirement">📈 300% YoY growth</div>
+                        <div class="requirement">🤖 AI in your stack</div>
+                        <div class="requirement">🚀 $10M+ ARR potential</div>
+                        <div class="requirement">⚡ Viral growth mechanics</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Bridge Round Trap -->
+        <section class="section" id="bridge-trap">
+            <div class="container">
+                <h2 class="section-title">Most bridges collapse.</h2>
+                <p class="section-subtitle">8% of 2022 seed startups that took a bridge made it to Series A. Bridge ≠ plan. It's often denial in funding form.</p>
+                
+                <div class="bridge-visual">
+                    <div class="bridge-structure">
+                        <div class="bridge-start">
+                            <div class="bridge-label">Seed Round</div>
+                            <div class="bridge-date">2021</div>
+                        </div>
+                        
+                        <div class="bridge-span">
+                            <div class="bridge-deck">
+                                <div class="bridge-label">Bridge Round</div>
+                                <div class="bridge-cracks"></div>
+                            </div>
+                            <div class="engineer-walking">🚶‍♀️</div>
+                        </div>
+                        
+                        <div class="bridge-end">
+                            <div class="bridge-label">Series A</div>
+                            <div class="bridge-date">Never</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bridge-stats">
+                    <div class="stat-box">
+                        <div class="stat-number">92%</div>
+                        <div class="stat-label">of bridges lead nowhere</div>
+                    </div>
+                    <div class="stat-explanation">
+                        <p class="role-specific engineer">That equity you were promised? Probably worthless.</p>
+                        <p class="role-specific founder">A bridge buys time. Not success. Fix the fundamentals.</p>
+                        <p class="role-specific advisor">Most bridges are founders avoiding hard decisions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Zombie Startups -->
+        <section class="section dark" id="zombie-startups">
+            <div class="container">
+                <h2 class="section-title">Raised in 2021. Still alive. Not growing.</h2>
+                <p class="section-subtitle">There are thousands of these. They might be yours.</p>
+                
+                <div class="zombie-slack">
+                    <div class="slack-window">
+                        <div class="slack-header">
+                            <div class="slack-logo">💬 #general</div>
+                            <div class="last-active">Last funding: 1,247 days ago</div>
+                        </div>
+                        <div class="slack-messages">
+                            <div class="message">
+                                <span class="user">founder-mike</span>
+                                <span class="text">we're still figuring out product-market fit</span>
+                                <span class="timestamp">3 years ago</span>
+                            </div>
+                            <div class="message">
+                                <span class="user">vp-sarah</span>
+                                <span class="text">maybe we should pivot to AI?</span>
+                                <span class="timestamp">2 years ago</span>
+                            </div>
+                            <div class="message">
+                                <span class="user">engineer-alex</span>
+                                <span class="text">...anyone hiring?</span>
+                                <span class="timestamp">6 months ago</span>
+                            </div>
+                        </div>
+                        <div class="cobwebs">🕸️</div>
+                    </div>
+                </div>
+
+                <div class="zombie-reality">
+                    <p class="callout">Founders can't quit. VCs won't kill. Everyone waits.</p>
+                    <div class="zombie-signs">
+                        <div class="sign">📉 Revenue flat for 2+ years</div>
+                        <div class="sign">🏢 Same team size since 2021</div>
+                        <div class="sign">💸 Burning cash with no growth plan</div>
+                        <div class="sign">🤔 "Pivoting" every 6 months</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Solo Founders -->
+        <section class="section" id="solo-founders">
+            <div class="container">
+                <h2 class="section-title">You can build alone. Doesn't mean you'll get funded.</h2>
+                <p class="section-subtitle">35% of startups are solo-founded. 17% of funded ones are.</p>
+                
+                <div class="solo-founder-visual">
+                    <div class="multi-armed-founder">
+                        <div class="founder-body">👤</div>
+                        <div class="arm arm-coding">💻 coding</div>
+                        <div class="arm arm-marketing">📱 marketing</div>
+                        <div class="arm arm-sales">📞 sales</div>
+                        <div class="arm arm-design">🎨 design</div>
+                        <div class="arm arm-support">💬 support</div>
+                        <div class="arm arm-ops">⚙️ ops</div>
+                    </div>
+                    <div class="ai-copilots">
+                        <div class="copilot">🤖 GitHub Copilot</div>
+                        <div class="copilot">🤖 Claude</div>
+                        <div class="copilot">🤖 Midjourney</div>
+                    </div>
+                </div>
+
+                <div class="funding-reality">
+                    <div class="stat-comparison">
+                        <div class="stat-group">
+                            <div class="stat-number">35%</div>
+                            <div class="stat-label">of new startups are solo</div>
+                        </div>
+                        <div class="vs">vs</div>
+                        <div class="stat-group">
+                            <div class="stat-number">17%</div>
+                            <div class="stat-label">of funded startups are solo</div>
+                        </div>
+                    </div>
+                    
+                    <div class="investor-quote">
+                        <p>"If you couldn't convince one person to quit their job and join you, how will you convince customers to buy from you?"</p>
+                        <cite>— Every VC ever</cite>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: Equity ≠ Exit -->
+        <section class="section" id="equity-reality">
+            <div class="container">
+                <h2 class="section-title">Your 0.5% might be worth $0.</h2>
+                <p class="section-subtitle">Dilution, liquidation, down rounds. It's all here to crush your dreams.</p>
+                
+                <div class="equity-breakdown">
+                    <div class="pie-chart-container">
+                        <div class="pie-chart" id="equity-pie">
+                            <div class="pie-slice founders" style="--angle: 144deg;" data-percentage="40%">
+                                <div class="slice-label">Founders 40%</div>
+                            </div>
+                            <div class="pie-slice employees" style="--angle: 72deg;" data-percentage="20%">
+                                <div class="slice-label">Employee Pool 20%</div>
+                            </div>
+                            <div class="pie-slice investors" style="--angle: 144deg;" data-percentage="40%">
+                                <div class="slice-label">Investors 40%</div>
+                            </div>
+                        </div>
+                        <div class="round-counter">After Round 1</div>
+                    </div>
+                </div>
+
+                <div class="exit-scenario">
+                    <div class="scenario-setup">
+                        <h3>Exit Scenario: Company sells for $120M</h3>
+                        <div class="your-equity">You own: 0.5% (50,000 shares)</div>
+                    </div>
+                    
+                    <div class="liquidation-waterfall">
+                        <div class="waterfall-item">
+                            <div class="item-label">Investors get paid first</div>
+                            <div class="item-amount">$100M</div>
+                        </div>
+                        <div class="waterfall-item">
+                            <div class="item-label">What's left for everyone else</div>
+                            <div class="item-amount">$20M</div>
+                        </div>
+                        <div class="waterfall-item highlight">
+                            <div class="item-label">Your 0.5%</div>
+                            <div class="item-amount">$3,200</div>
+                        </div>
+                    </div>
+
+                    <div class="reality-hit">
+                        <p>The company sold for $120M. You got $3,200. Nice.</p>
+                        <p class="role-specific engineer">Should have negotiated salary instead of equity.</p>
+                        <p class="role-specific founder">This is why liquidation preferences exist.</p>
+                        <p class="role-specific advisor">Always understand the cap table before you give advice.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 9: Interactive Checklist -->
+        <section class="section" id="startup-checklist">
+            <div class="container">
+                <h2 class="section-title">Be nosy. It might save your year.</h2>
+                <p class="section-subtitle role-specific engineer">If you don't ask these questions, someone else will. And they'll get promoted instead.</p>
+                <p class="section-subtitle role-specific founder">Answer these honestly. Your team is asking behind your back.</p>
+                <p class="section-subtitle role-specific advisor">These are the questions that matter. Everything else is noise.</p>
+                
+                <div class="startup-health-checklist">
+                    <div class="checklist-item" data-weight="3">
+                        <input type="checkbox" id="last-round" class="checkbox">
+                        <label for="last-round">When was the last round?</label>
+                        <div class="tooltip">
+                            <span class="tooltip-icon">?</span>
+                            <div class="tooltip-content">More than 18 months = red flag. More than 30 months = zombie territory.</div>
+                        </div>
+                    </div>
+                    
+                    <div class="checklist-item" data-weight="5">
+                        <input type="checkbox" id="profitable" class="checkbox">
+                        <label for="profitable">Is the company profitable?</label>
+                        <div class="tooltip">
+                            <span class="tooltip-icon">?</span>
+                            <div class="tooltip-content">Default alive > default dead. Always.</div>
+                        </div>
+                    </div>
+                    
+                    <div class="checklist-item" data-weight="2">
+                        <input type="checkbox" id="team-size" class="checkbox">
+                        <label for="team-size">How big is the team?</label>
+                        <div class="tooltip">
+                            <span class="tooltip-icon">?</span>
+                            <div class="tooltip-content">If it's growing without revenue growing, that's a problem.</div>
+                        </div>
+                    </div>
+                    
+                    <div class="checklist-item" data-weight="4">
+                        <input type="checkbox" id="arr-per-fte" class="checkbox">
+                        <label for="arr-per-fte">ARR per FTE?</label>
+                        <div class="tooltip">
+                            <span class="tooltip-icon">?</span>
+                            <div class="tooltip-content">Under $200k = trouble. Over $400k = promising. Over $1M = unicorn territory.</div>
+                        </div>
+                    </div>
+                    
+                    <div class="checklist-item" data-weight="4">
+                        <input type="checkbox" id="bridge-round" class="checkbox">
+                        <label for="bridge-round">Is there a bridge round happening?</label>
+                        <div class="tooltip">
+                            <span class="tooltip-icon">?</span>
+                            <div class="tooltip-content">Bridge rounds have an 8% success rate. Plan accordingly.</div>
+                        </div>
+                    </div>
+                    
+                    <div class="checklist-item" data-weight="3">
+                        <input type="checkbox" id="cap-table" class="checkbox">
+                        <label for="cap-table">Do I understand the cap table?</label>
+                        <div class="tooltip">
+                            <span class="tooltip-icon">?</span>
+                            <div class="tooltip-content">Liquidation preferences, down rounds, and dilution will crush your equity dreams.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="health-score">
+                    <div class="score-display">
+                        <div class="score-number">0</div>
+                        <div class="score-label">Health Score</div>
+                    </div>
+                    <div class="score-interpretation">
+                        <div class="score-meaning" data-score="healthy">🚀 This startup has a pulse</div>
+                        <div class="score-meaning" data-score="concerning">⚠️ Proceed with caution</div>
+                        <div class="score-meaning" data-score="danger">☠️ Update your resume</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 10: Default Alive vs Delusional -->
+        <section class="section" id="default-alive">
+            <div class="container">
+                <h2 class="section-title">Is your startup default alive? Or default delusional?</h2>
+                <p class="section-subtitle">Most companies won't IPO. Many won't raise again. Some should shut down.</p>
+                
+                <div class="fork-in-road">
+                    <div class="current-position">
+                        <div class="position-marker">📍 You are here</div>
+                        <div class="position-label">Your startup today</div>
+                    </div>
+                    
+                    <div class="path-options">
+                        <div class="path path-raise" data-path="raise">
+                            <div class="path-icon">💰</div>
+                            <div class="path-label">Raise Again</div>
+                            <div class="path-difficulty">Difficulty: Extreme</div>
+                            <div class="path-description">Need 300% growth + AI story</div>
+                        </div>
+                        
+                        <div class="path path-bootstrap" data-path="bootstrap">
+                            <div class="path-icon">🛠️</div>
+                            <div class="path-label">Bootstrap</div>
+                            <div class="path-difficulty">Difficulty: Hard</div>
+                            <div class="path-description">Cut costs, focus on revenue</div>
+                        </div>
+                        
+                        <div class="path path-acquire" data-path="acquire">
+                            <div class="path-icon">🏢</div>
+                            <div class="path-label">Get Acquired</div>
+                            <div class="path-difficulty">Difficulty: Medium</div>
+                            <div class="path-description">Find strategic buyer</div>
+                        </div>
+                        
+                        <div class="path path-fold" data-path="fold">
+                            <div class="path-icon">🪦</div>
+                            <div class="path-label">Quietly Fold</div>
+                            <div class="path-difficulty">Difficulty: Easy</div>
+                            <div class="path-description">Return money, move on</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="path-details" id="path-details">
+                    <div class="detail-content" data-path="raise">
+                        <h4>Raising Again</h4>
+                        <p>VCs want to see 300% YoY growth, AI integration, and a path to $100M+ revenue. If you don't have these, you're not raising.</p>
+                        <ul>
+                            <li>Perfect your AI story</li>
+                            <li>Show exponential growth</li>
+                            <li>Find warm intros</li>
+                            <li>Prepare for 18+ month process</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="detail-content" data-path="bootstrap">
+                        <h4>Bootstrapping</h4>
+                        <p>Cut burn to $0, focus obsessively on revenue. This is the path most startups should take but won't admit.</p>
+                        <ul>
+                            <li>Eliminate non-revenue generating roles</li>
+                            <li>Move to cheaper locations/remote</li>
+                            <li>Focus on enterprise sales</li>
+                            <li>Build profitability muscle</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="detail-content" data-path="acquire">
+                        <h4>Getting Acquired</h4>
+                        <p>Find a strategic buyer who values your team, tech, or customer base. Acquihires are real exits.</p>
+                        <ul>
+                            <li>Identify strategic buyers</li>
+                            <li>Build relationships early</li>
+                            <li>Highlight unique assets</li>
+                            <li>Be realistic about valuation</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="detail-content" data-path="fold">
+                        <h4>Folding Gracefully</h4>
+                        <p>Return remaining money to investors, help team find new roles, and move on. Sometimes this is the smartest choice.</p>
+                        <ul>
+                            <li>Calculate remaining runway</li>
+                            <li>Have honest investor conversations</li>
+                            <li>Help team with job placement</li>
+                            <li>Plan your next move</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 11: Conclusion -->
+        <section class="section conclusion" id="conclusion">
+            <div class="container">
+                <h2 class="section-title">The game didn't end. It got smarter.</h2>
+                <p class="section-subtitle">Build lean. Ask better questions. Don't pretend it's 2021.</p>
+                
+                <div class="final-wisdom">
+                    <div class="wisdom-card role-specific engineer">
+                        <h3>For Engineers</h3>
+                        <p>Your skills matter more than ever. Choose companies that can pay you well and give you equity that might actually be worth something.</p>
+                        <ul>
+                            <li>Learn AI tools (everyone else is)</li>
+                            <li>Join profitable or near-profitable companies</li>
+                            <li>Ask about ARR per FTE before joining</li>
+                            <li>Negotiate salary over equity</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="wisdom-card role-specific founder">
+                        <h3>For Founders</h3>
+                        <p>Default alive is the new default dead. Build something people will pay for. Raise money as a growth accelerant, not a life support.</p>
+                        <ul>
+                            <li>Focus on revenue per employee</li>
+                            <li>AI isn't optional anymore</li>
+                            <li>Smaller teams, bigger outcomes</li>
+                            <li>Have an honest conversation with your team</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="wisdom-card role-specific advisor">
+                        <h3>For Advisors</h3>
+                        <p>The companies in your portfolio need honest advice, not cheerleading. Help them face reality before they run out of money.</p>
+                        <ul>
+                            <li>Push for profitability conversations</li>
+                            <li>Help identify acquisition opportunities</li>
+                            <li>Be honest about funding prospects</li>
+                            <li>Support graceful exits when needed</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="cta-section">
+                    <button class="download-btn" id="download-checklist">
+                        📋 Download the Startup Health Checklist
+                    </button>
+                    
+                    <div class="share-section">
+                        <p>Send this to your favorite founder in denial:</p>
+                        <div class="share-buttons">
+                            <button class="share-btn" data-platform="twitter">Share on Twitter</button>
+                            <button class="share-btn" data-platform="linkedin">Share on LinkedIn</button>
+                            <button class="share-btn" data-platform="email">Send via Email</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="credits">
+                    <p>Built with data from Carta, First Round, and the collective trauma of startup employees everywhere.</p>
+                    <p class="easter-egg" id="easter-egg-trigger">🥚</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Hidden Easter Egg -->
+    <div class="easter-egg-modal" id="easter-egg-modal">
+        <div class="modal-content">
+            <div class="modal-close">&times;</div>
+            <h3>Secret Founder Slack Messages</h3>
+            <div class="fake-slack">
+                <div class="message">
+                    <span class="user">mike-ceo</span>
+                    <span class="text">we're doing great! just need to find product-market fit</span>
+                    <span class="timestamp">yesterday</span>
+                </div>
+                <div class="message">
+                    <span class="user">mike-ceo</span>
+                    <span class="text">also does anyone know a good bankruptcy lawyer</span>
+                    <span class="timestamp">2 minutes ago</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
